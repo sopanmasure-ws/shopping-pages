@@ -1,9 +1,27 @@
 import { useParams } from 'react-router-dom'
+import { useState, useEffect } from 'react'
 import './productDetails.css'
 export const ProductDetails = ({ products }) => {
     const { id } = useParams()
-    const product = products.find(p => p.id === parseInt(id))
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    
+    
+      const [product, setProduct] = useState(null); 
+      
+      useEffect(() => {
+        const fetchProduct = async () => {
+          try {
+            const product = products.find(p => p.id === parseInt(id))
+            setProduct(product);
+          } catch (error) {
+            console.error('Error fetching product:', error);
+          }
+        }
+        fetchProduct();
+      }, [id, products]);
+
+    if (!product) {
+        return <div>Loading...</div>;
+    }
+
     return (
         <div className='productDetailsContainer'>
             <div className='productCard'>
