@@ -1,0 +1,51 @@
+.products{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    /* background-color: lightgray; */
+}
+
+.imageDiv{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.productImage{
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.Eachproduct{
+    border-radius: 30px;
+    border: 2px solid black;
+    padding: 15px;
+    margin: 0;
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.Eachproduct:hover{
+    background-color: lightskyblue;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.titleName {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.price{
+    font-size: 16px;
+    color: blue;
+    margin-top: 10px;
+    font-weight: bold;
+}

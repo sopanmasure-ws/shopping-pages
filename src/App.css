@@ -1,0 +1,28 @@
+.app-layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.app-content {
+    flex: 1;
+}
+
+.header {
+    background-color: rgb(96, 211, 211);
+    padding: 10px;
+    text-align: left;
+    padding-right: 5px;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer {
+    background-color: rgb(96, 211, 211);
+    padding: 10px;
+    text-align: center;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
